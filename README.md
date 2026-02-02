@@ -1,4 +1,4 @@
-*University of Science and Technology - Vietnam National University, Ho Chi Minh City*
+*Ho Chi Minh City University of Technology - Vietnam National University, Ho Chi Minh City*
 
 *Học kì 221 - Năm học 2022-2023*
 # Logic Design Project
